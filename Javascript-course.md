@@ -30,4 +30,10 @@ function skipFirstCharacter(text) {
     return text.substring(6, 10 ) // 07-05
 }
 
+// Of 2024-07-05 > 24-07-05
+
+function skipFirstCharacter(text) {
+    return text.substring(4, 10 ) // 24-07-05
+}
+
 ```
