@@ -1,0 +1,20 @@
+## Werkwijze
+Volg wekelijks verschillende lessen ven [learnjavascript.online](https://learnjavascript.online/). (De eerste 77 lessen zijn gratis, er is studentenkorting voor als je meer lessen wil volgen)
+
+Hou in een leerlog bij wat je zoal leert. Dit kun je ook gebruiken om iets terug te lezen en anderen uit te leggen hoe Javascript werkt. Je kan het bijhouden in de wiki van deze deeltaak, maar ook in je we-love-web blog.
+
+Probeer wat je hebt geleerd toe passen in de leertaak. Noteer dan in de leertaak wat je hebt toegepast en verwijs naar je leerlog.
+
+## Week 1 
+> 📅 22 april
+
+Ik ben begonnen met de `Learn JavaScript`, ik begon met het uitlezen van strings en van alleen bepaalde characters uitlezen. 
+
+### Toepassen in project:
+Dit kan ik gebruiken voor het uitlezen van de datums, nu wordt het zo uitgelezen: 2024-04-04 | 2024-07-05, alleen ik vind dit te lang. Ik wil dat de jaartal er niet bij staat, dus zou ik dit kunnen gebruiken
+
+``` js
+const language = "JavaScript";
+language.substring(1, 4); //"ava"
+
+```
