@@ -13,8 +13,18 @@ Ik ben begonnen met de `Learn JavaScript`, ik begon met het uitlezen van strings
 ### Toepassen in project:
 Dit kan ik gebruiken voor het uitlezen van de datums, nu wordt het zo uitgelezen: 2024-04-04 | 2024-07-05, alleen ik vind dit te lang. Ik wil dat de jaartal er niet bij staat, dus zou ik dit kunnen gebruiken
 
+Voorbeeld uit JavaScript learning:
+
 ``` js
 const language = "JavaScript";
 language.substring(1, 4); //"ava"
+
+```
+
+Hoe ik het zelf zou kunnen toepassen:
+
+``` js
+const language = "2024-02-02";
+language.substring(6, -1); //"02-02"
 
 ```
