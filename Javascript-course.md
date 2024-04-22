@@ -24,7 +24,10 @@ language.substring(1, 4); //"ava"
 Hoe ik het zelf zou kunnen toepassen:
 
 ``` js
-const language = "2024-02-02";
-language.substring(6, -1); //"02-02"
+// 2024-07-05
+
+function skipFirstCharacter(text) {
+    return text.substring(6, 10 ) // 07-05
+}
 
 ```
