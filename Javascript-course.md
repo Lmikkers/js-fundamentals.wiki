@@ -1,4 +1,4 @@
-!-- 
+<!-- 
 ## Werkwijze
 Volg wekelijks verschillende lessen ven [learnjavascript.online](https://learnjavascript.online/). (De eerste 77 lessen zijn gratis, er is studentenkorting voor als je meer lessen wil volgen)
 
