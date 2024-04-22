@@ -24,7 +24,7 @@ language.substring(1, 4); //"ava"
 Hoe ik het zelf zou kunnen toepassen:
 
 ``` js
-// 2024-07-05
+// 2024-07-05 > 07-05
 
 function skipFirstCharacter(text) {
     return text.substring(6, 10 ) // 07-05
