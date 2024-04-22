@@ -10,6 +10,15 @@ Probeer wat je hebt geleerd toe passen in de leertaak. Noteer dan in de leertaak
 
 Ik ben begonnen met de `Learn JavaScript`, ik begon met het uitlezen van strings en van alleen bepaalde characters uitlezen. Ik kwam daarna uit op `substring`, dit kan ik mooi toepassen in mijn project, zie uitleg hieronder. Ik kwam erachter dat ik niet meer zoveel basis kennis weet van `JavaScript`, dus ga ik nu beginnen aan `Learn Programming`.
 
+`Substring`
+> A substring is a part or a portion of a string. For example, "rain" is a substring of the string "brain" because you can get "rain" by taking the last 4 characters.
+
+Zo zou je het kunnen gebruiken, dus bij indexStart vul je waar wilt dat het begint, dus bij het voorbeeld hierboven, 1 = r en dan voor einde, 4. `.substring(1, 4)`
+
+``` js
+someString.substring(indexStart, indexEnd)
+```
+
 ### Toepassen in project:
 Dit kan ik gebruiken voor het uitlezen van de datums, nu wordt het zo uitgelezen: 2024-04-04 | 2024-07-05, alleen ik vind dit te lang. Ik wil dat de jaartal er niet bij staat, dus zou ik dit kunnen gebruiken
 
