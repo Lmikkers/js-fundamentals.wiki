@@ -67,7 +67,7 @@ just works!`
 
 ```
 
-Ook kun je in de template string een variable zetten, zie voorbeeld: Dit heet `Interpolation `
+Ook kun je in de template string een variable zetten, zie voorbeeld: Dit heet `Interpolation `, zo schrijf je dan een variable inline: `${language}`
 
 ``` js
 let language = "JavaScript";
