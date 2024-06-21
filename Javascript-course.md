@@ -8,7 +8,6 @@ Probeer wat je hebt geleerd toe passen in de leertaak. Noteer dan in de leertaak
 
 -->
 
-## Week 1 
 > 📅 22 april
 
 Ik ben begonnen met de `Learn JavaScript`, ik begon met het uitlezen van strings en van alleen bepaalde characters uitlezen. Ik kwam daarna uit op `substring`, dit kan ik mooi toepassen in mijn project, zie uitleg hieronder. Ik kwam erachter dat ik niet meer zoveel basis kennis weet van `JavaScript`, dus ga ik nu beginnen aan `Learn Programming`.
